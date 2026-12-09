@@ -2,6 +2,8 @@
 
 A modern, responsive, and animated commercial website concept built for **Bright Future Academy** as a freelance portfolio showcase by **Pavishini Karthikeyan**.
 
+**Live Demo:** [https://pavishini.github.io/bright-future-academy/](https://pavishini.github.io/bright-future-academy/)
+
 ## Author & Ownership
 
 - **Creator:** Pavishini Karthikeyan
