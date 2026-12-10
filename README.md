@@ -1,62 +1,107 @@
 # Bright Future Academy — Educational Institute Website
 
-A modern, responsive, and animated commercial website concept built for **Bright Future Academy** as a freelance portfolio showcase by **Pavishini Karthikeyan**.
+A modern, fully responsive, and richly animated commercial website concept built for **Bright Future Academy** as a freelance portfolio showcase by **Pavishini Karthikeyan**.
 
-**Live Demo:** [https://pavishini.github.io/bright-future-academy/](https://pavishini.github.io/bright-future-academy/)
+**Live Website:** [https://pavishini.github.io/bright-future-academy/](https://pavishini.github.io/bright-future-academy/)  
+**Repository:** [https://github.com/Pavishini/bright-future-academy](https://github.com/Pavishini/bright-future-academy)
 
-## Author & Ownership
+---
 
-- **Creator:** Pavishini Karthikeyan
+## Visual Preview
+
+![Bright Future Academy Hero Illustration](assets/images/hero-students.jpg)
+
+> **Demo Content Notice:** Sample metrics, student testimonials, and academy contact details are clearly labeled as illustrative placeholder data so a real educational institution can replace them with verified details prior to launch.
+
+---
+
+## Author & Freelance Ownership
+
+- **Designed & Developed by:** Pavishini Karthikeyan
 - **GitHub Portfolio:** [github.com/Pavishini](https://github.com/Pavishini?tab=repositories)
 - **LinkedIn:** [linkedin.com/in/pavishini-k](https://www.linkedin.com/in/pavishini-k)
-
-> **Demo Notice:** Sample statistics, testimonials, and academy contact details are clearly labeled as illustrative placeholder data so a real educational institute can replace them with verified details before production launch.
 
 ---
 
 ## Brand Color System
 
-Designed around a cohesive, single-family blue identity:
+Built strictly around a cohesive five-color blue identity with zero unrelated hues:
 
 | Role | Color | Hex |
 | :--- | :--- | :--- |
-| Section Backgrounds | Light Blue | `#E3F2FD` |
-| Borders & Subtle Gradients | Soft Blue | `#90CAF9` |
-| Buttons, Links & Highlights | Primary Blue | `#2196F3` |
-| Headings, Navbar & Footer | Deep Navy Blue | `#0D47A1` |
-| Cards & Content Surfaces | White | `#FFFFFF` |
+| Section Backgrounds & Hero Gradient | Light Blue | `#E3F2FD` |
+| Borders, Shadows & Decorative Accents | Soft Blue | `#90CAF9` |
+| Buttons, Links & Interactive Highlights | Primary Blue | `#2196F3` |
+| Headings, Sticky Navbar & Footer | Deep Navy Blue | `#0D47A1` |
+| Cards & Content Containers | White | `#FFFFFF` |
 
 ---
 
-## Key Features
+## Implemented Sections & Features
 
-- **Sticky Navigation Bar:** Deep navy header with graduation-cap emblem, scroll progress bar, active section tracking, and an accessible mobile hamburger drawer.
-- **Animated Hero Section:** Full-width light-blue gradient hero with staggered entrance animations, SVG underline draw, floating educational icons, and mouse-driven 3D illustration parallax.
-- **About Us & Demo Stats:** Split layout with mentorship illustration, four highlight cards, and scroll-triggered animated demo counters.
-- **Courses & Interactive Modal:** Five subject cards (`Mathematics`, `Science`, `Computer Science`, `English`, `Competitive Exam Preparation`) with a course overview modal that pre-selects the chosen course in the enquiry form.
-- **Why Choose Us:** Six animated feature cards with hover highlights.
-- **Learning Experience Timeline:** Horizontal 4-step timeline on desktop (vertical on mobile) with an animated connecting progress line.
-- **Testimonials Carousel:** Interactive slider with previous/next controls, pagination dots, keyboard arrow support, and hover auto-pause.
-- **FAQ Accordion:** Smooth CSS grid-row accordion with accessible `aria-expanded` controls.
-- **Contact & Enquiry Form:** Client-side validation for name, email format, 10–15 digit phone format, course selection, and message length, plus a WhatsApp enquiry link.
+1. **Sticky Navigation Bar** — Deep navy header with graduation-cap emblem, live scroll-progress bar, active section highlighting, sheen CTA button, and an accessible mobile hamburger drawer.
+2. **Hero Section** — Light-blue gradient backdrop, SVG underline draw animation, floating educational icons/chips, mouse-driven 3D illustration parallax, dual CTAs, and scroll-down indicator.
+3. **About Us & Demo Statistics** — Split layout with mentorship illustration, four core value cards, and scroll-triggered animated number counters clearly labeled as illustrative demo data.
+4. **Courses & Interactive Details Modal** — Five subject cards (`Mathematics`, `Science`, `Computer Science`, `English`, `Competitive Exam Preparation`). Clicking **Learn More** opens a course overview modal that pre-selects that course in the enquiry form.
+5. **Why Choose Us** — Six animated white feature cards with icon hover halo rings and top accent bars.
+6. **Learning Experience Timeline** — Four-step student journey arranged as a horizontal timeline on desktop and a vertical timeline on mobile, featuring an animated connecting line draw.
+7. **Testimonials Carousel** — Smooth slide-and-scale carousel with previous/next controls, pagination dots, Left/Right keyboard arrow support, and hover/focus auto-pause.
+8. **FAQ Accordion** — Smooth CSS grid-row accordion with accessible `aria-expanded` toggles and editable placeholder answers.
+9. **Contact & Enquiry Form** — Validated form (`Full Name`, `Email Address`, `Phone Number`, `Select Course`, `Message`) checking required fields, email format, and 10–15 digit phone numbers locally, alongside a WhatsApp enquiry link and static-demo confirmation notice.
+10. **Footer & Portfolio Badge** — Deep navy footer with quick/course links, contact placeholders, social icons, creator attribution, back-to-top button, and a dismissible portfolio ownership badge.
+
+---
+
+## Animations & Accessibility
+
+- Staggered scroll-triggered card reveals via `IntersectionObserver`
+- Directional slide-ins for split layouts and timeline progress drawing
+- Button light-sheen sweeps, stat completion pops, and icon hover micro-interactions
+- Semantic HTML5 landmarks, keyboard-accessible modal/accordion/carousel controls, and full `prefers-reduced-motion` support
+
+---
+
+## Project Structure
+
+```text
+Bright Future Academy/
+├── index.html                        # Semantic single-page application markup & metadata
+├── css/
+│   └── styles.css                    # Brand palette, responsive grids, & CSS animations
+├── js/
+│   └── main.js                       # Interactive UI controls, observers, & form validation
+├── assets/
+│   └── images/
+│       ├── hero-students.jpg         # Custom blue-palette hero illustration
+│       ├── about-mentorship.jpg      # Custom mentorship illustration
+│       └── contact-support.jpg       # Custom admissions support illustration
+└── README.md                         # Project documentation
+```
 
 ---
 
 ## Tech Stack
 
-- **HTML5** — Semantic landmarks, ARIA roles, Open Graph & author metadata
-- **CSS3** — Custom properties, CSS Grid/Flexbox, keyframe animations, `prefers-reduced-motion` support
-- **Vanilla JavaScript (ES6+)** — `IntersectionObserver`, `requestAnimationFrame`, accessible modal/accordion/carousel controls, and client-side form validation
+- **HTML5** — Semantic structure, ARIA roles, canonical & Open Graph / Twitter social metadata
+- **CSS3** — Custom properties, CSS Grid & Flexbox, keyframe animations, responsive breakpoints
+- **Vanilla JavaScript (ES6+)** — Zero external runtime dependencies
 
 ---
 
 ## Running Locally
 
-No build tools or dependencies are required.
+No build tools or package installation required:
 
 ```powershell
-# Using Python 3
 python -m http.server 8000
 ```
 
 Then open `http://localhost:8000` in your browser, or open `index.html` directly.
+
+---
+
+## Customizing for a Real Client Deployment
+
+- Replace placeholder phone, email, campus address, and WhatsApp number in `index.html`.
+- Replace demo statistics and sample testimonials with verified institute metrics and reviews.
+- Connect `#enquiry-form` in `js/main.js` to a backend API or form service (such as Formspree or Web3Forms) to receive live submissions.
