@@ -1,15 +1,19 @@
 # Bright Future Academy — Educational Institute Website
 
+[![Open Live Website](https://img.shields.io/badge/Open_Live_Website-Bright_Future_Academy-2196F3?style=for-the-badge&logo=googlechrome&logoColor=white)](https://pavishini.github.io/bright-future-academy/)
+[![GitHub Repository](https://img.shields.io/badge/GitHub-Repository-0D47A1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Pavishini/bright-future-academy)
+
 A modern, fully responsive, and richly animated commercial website concept built for **Bright Future Academy** as a freelance portfolio showcase by **Pavishini Karthikeyan**.
 
-**Live Website:** [https://pavishini.github.io/bright-future-academy/](https://pavishini.github.io/bright-future-academy/)  
-**Repository:** [https://github.com/Pavishini/bright-future-academy](https://github.com/Pavishini/bright-future-academy)
+### Open the Live Website
+**[Click here to open Bright Future Academy Live →](https://pavishini.github.io/bright-future-academy/)**  
+Direct URL: `https://pavishini.github.io/bright-future-academy/`
 
 ---
 
 ## Visual Preview
 
-![Bright Future Academy Hero Illustration](assets/images/hero-students.jpg)
+[![Bright Future Academy Hero Illustration](assets/images/hero-students.jpg)](https://pavishini.github.io/bright-future-academy/)
 
 > **Demo Content Notice:** Sample metrics, student testimonials, and academy contact details are clearly labeled as illustrative placeholder data so a real educational institution can replace them with verified details prior to launch.
 
